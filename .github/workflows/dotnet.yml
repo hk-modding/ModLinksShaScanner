@@ -37,11 +37,8 @@ jobs:
 
       - name: Zip
         run: |
-            ls -la ./
-            ls -la ./artifacts/
-            ls -la ./artifacts/linux/
-            chmod +x ./artifacts/linux/ModLinksScanner
-            zip -jr linux.zip ./artifacts/linux/*
+            chmod +x ./artifacts/ModLinksScanner
+            zip -jr linux.zip ./artifacts/*
 
       - name: Create release if a new tag is pushed
         uses: softprops/action-gh-release@v3
