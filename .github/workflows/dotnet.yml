@@ -37,7 +37,7 @@ jobs:
 
       - name: Zip
         run: |
-            chmod +x ./artifacts/linux/ModlinksScanner
+            chmod +x ./artifacts/linux/ModLinksScanner
             zip -jr linux.zip ./artifacts/linux/*
 
       - name: Create release if a new tag is pushed
