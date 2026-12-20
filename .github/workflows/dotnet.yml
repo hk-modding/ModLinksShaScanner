@@ -37,6 +37,9 @@ jobs:
 
       - name: Zip
         run: |
+            ls -la ./
+            ls -la ./artifacts/
+            ls -la ./artifacts/linux/
             chmod +x ./artifacts/linux/ModLinksScanner
             zip -jr linux.zip ./artifacts/linux/*
 
